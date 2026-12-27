@@ -1,0 +1,214 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Я люблю тебя ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle, #4b0928, #13000e);
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    padding: 25px 12px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    color: #ffb6d0;
+    margin-bottom: 12px;
+    text-shadow: 0 0 20px #ff176b;
+}
+
+.subtitle {
+    color: #ffd3e2;
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+.heart {
+    width: 100%;
+    max-width: 430px;
+    aspect-ratio: 1 / 0.9;
+    margin: 0 auto;
+    position: relative;
+    animation: heartbeat 1.5s infinite;
+    filter: drop-shadow(0 0 25px #ff176b);
+}
+
+.heart svg {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+}
+
+.heart-content {
+    position: absolute;
+    top: 24%;
+    left: 17%;
+    width: 66%;
+    height: 59%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-align: center;
+}
+
+.main-love {
+    color: white;
+    font-size: clamp(17px, 5vw, 25px);
+    font-weight: bold;
+    text-shadow: 0 0 12px white;
+    margin-bottom: 9px;
+}
+
+.translations {
+    width: 100%;
+    height: 75%;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #ff9cbe transparent;
+    font-size: clamp(10px, 2.8vw, 13px);
+    line-height: 1.65;
+    color: #fff0f5;
+}
+
+.translations p {
+    margin: 2px 0;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.055); }
+}
+
+.message {
+    margin-top: 20px;
+    font-size: 20px;
+    line-height: 1.6;
+    color: #ffd3e2;
+}
+
+button {
+    margin-top: 22px;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(45deg, #ff176b, #ff77a5);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    box-shadow: 0 0 25px #ff176b;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(.95);
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    font-size: 24px;
+    color: #ffb6d0;
+    animation: appear 1s;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 13px;
+    color: #c98ba5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ Для самого дорогого человека ❤️</h1>
+
+<div class="subtitle">
+У меня есть кое-что особенное для тебя...
+</div>
+
+<div class="heart">
+
+<svg viewBox="0 0 500 450">
+<defs>
+<linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#ff174d"/>
+<stop offset="50%" stop-color="#ff397d"/>
+<stop offset="100%" stop-color="#a50048"/>
+</linearGradient>
+</defs>
+
+<path
+d="M250 420
+C220 390 20 250 20 130
+C20 35 140 0 250 115
+C360 0 480 35 480 130
+C480 250 280 390 250 420Z"
+fill="url(#heartGradient)"
+stroke="#ff9cbe"
+stroke-width="5"
+/>
+</svg>
+
+<div class="heart-content">
+
+<div class="main-love">
+Я ЛЮБЛЮ ТЕБЯ ❤️
+</div>
+
+<div class="translations">
+
+<p>🇬🇧 English — I love you</p>
+<p>🇪🇸 Español — Te amo</p>
+<p>🇫🇷 Français — Je t'aime</p>
+<p>🇩🇪 Deutsch — Ich liebe dich</p>
+<p>🇮🇹 Italiano — Ti amo</p>
+<p>🇵🇹 Português — Eu te amo</p>
+<p>🇳🇱 Nederlands — Ik hou van jou</p>
+<p>🇵🇱 Polski — Kocham cię</p>
+<p>🇺🇦 Українська — Я тебе кохаю</p>
+<p>🇧🇾 Беларуская — Я цябе кахаю</p>
+<p>🇹🇷 Türkçe — Seni seviyorum</p>
+<p>🇸🇦 العربية — أحبك</p>
+<p>🇮🇱 עברית — אני אוהב אותך</p>
+<p>🇮🇷 فارسی — دوستت دارم</p>
+<p>🇮🇳 हिन्दी — मैं तुमसे प्यार करता हूँ</p>
+<p>🇧🇩 বাংলা — আমি তোমাকে ভালোবাসি</p>
+<p>🇨🇳 中文 — 我爱你</p>
+<p>🇯🇵 日本語 — 愛してる</p>
+<p>🇰🇷 한국어 — 사랑해</p>
+<p>🇹🇭 ไทย — ฉันรักคุณ</p>
+<p>🇻🇳 Tiếng Việt — Anh yêu em</p>
+<p>🇮🇩 Indonesia — Aku cinta kamu</p>
+<p>🇲🇾
